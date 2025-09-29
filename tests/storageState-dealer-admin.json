@@ -1,0 +1,73 @@
+{
+  "cookies": [
+    {
+      "name": "nctvAuthToken",
+      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1lIjoidGVzdGJvdEBkZWFsZXItYWRtaW4uY29tIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiJlZDFjYzdkMS0yNjQzLTQ5NjgtODNmZS03NTY2ODc0ODNjYmYiLCJodHRwOi8vc2NoZW1hcy5taWNyb3NvZnQuY29tL3dzLzIwMDgvMDYvaWRlbnRpdHkvY2xhaW1zL3JvbGUiOiJEZWFsZXIgQWRtaW4iLCJuYmYiOjE3NTg3MDc2NTQsImV4cCI6MTc1ODc0MzY1NCwiaXNzIjoiSkRlY29ycyBMTEMiLCJhdWQiOiJBbnlvbmUifQ.71_uKHdGpuMwXASxCjmUNXyHAgcHmZbbeIjoOIWkhFs",
+      "domain": "dev-api.n-compass.online",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "nctvRefToken",
+      "value": "vgdoeK4Zqot8yiPLKC0CAsCMXM7bYhZkvsj6PBJPWdc%3D",
+      "domain": "dev-api.n-compass.online",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "nctvDealerId",
+      "value": "",
+      "domain": "dev-api.n-compass.online",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "nctvRoleName",
+      "value": "Dealer%20Admin",
+      "domain": "dev-api.n-compass.online",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "nctvRoleId",
+      "value": "bb7a0880-495c-11ea-b77f-2e728ce81950",
+      "domain": "dev-api.n-compass.online",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://dev-dashboard.n-compass.online",
+      "localStorage": [
+        {
+          "name": "installation_ischecked",
+          "value": "{\"value\":false,\"timestamp\":\"2025-09-24T09:54:14.529Z\"}"
+        },
+        {
+          "name": "current_user",
+          "value": "{\"user_id\":\"ed1cc7d1-2643-4968-83fe-756687483cbf\",\"firstname\":\"botFirstName\",\"lastname\":\"botLastname\",\"role_id\":\"bb7a0880-495c-11ea-b77f-2e728ce81950\",\"roleInfo\":\"\",\"jwt\":{\"token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1lIjoidGVzdGJvdEBkZWFsZXItYWRtaW4uY29tIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiJlZDFjYzdkMS0yNjQzLTQ5NjgtODNmZS03NTY2ODc0ODNjYmYiLCJodHRwOi8vc2NoZW1hcy5taWNyb3NvZnQuY29tL3dzLzIwMDgvMDYvaWRlbnRpdHkvY2xhaW1zL3JvbGUiOiJEZWFsZXIgQWRtaW4iLCJuYmYiOjE3NTg3MDc2NTQsImV4cCI6MTc1ODc0MzY1NCwiaXNzIjoiSkRlY29ycyBMTEMiLCJhdWQiOiJBbnlvbmUifQ.71_uKHdGpuMwXASxCjmUNXyHAgcHmZbbeIjoOIWkhFs\",\"refreshToken\":\"vgdoeK4Zqot8yiPLKC0CAsCMXM7bYhZkvsj6PBJPWdc=\"}}"
+        },
+        {
+          "name": "current_token",
+          "value": "{\"token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1lIjoidGVzdGJvdEBkZWFsZXItYWRtaW4uY29tIiwiaHR0cDovL3NjaGVtYXMueG1sc29hcC5vcmcvd3MvMjAwNS8wNS9pZGVudGl0eS9jbGFpbXMvbmFtZWlkZW50aWZpZXIiOiJlZDFjYzdkMS0yNjQzLTQ5NjgtODNmZS03NTY2ODc0ODNjYmYiLCJodHRwOi8vc2NoZW1hcy5taWNyb3NvZnQuY29tL3dzLzIwMDgvMDYvaWRlbnRpdHkvY2xhaW1zL3JvbGUiOiJEZWFsZXIgQWRtaW4iLCJuYmYiOjE3NTg3MDc2NTQsImV4cCI6MTc1ODc0MzY1NCwiaXNzIjoiSkRlY29ycyBMTEMiLCJhdWQiOiJBbnlvbmUifQ.71_uKHdGpuMwXASxCjmUNXyHAgcHmZbbeIjoOIWkhFs\",\"refreshToken\":\"vgdoeK4Zqot8yiPLKC0CAsCMXM7bYhZkvsj6PBJPWdc=\"}"
+        }
+      ]
+    }
+  ]
+}

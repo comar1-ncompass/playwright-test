@@ -1,0 +1,22 @@
+{
+  "cookies": [],
+  "origins": [
+    {
+      "origin": "https://dev-dashboard.n-compass.online",
+      "localStorage": [
+        {
+          "name": "installation_ischecked",
+          "value": "{\"value\":false,\"timestamp\":\"2025-09-24T09:25:10.866Z\"}"
+        },
+        {
+          "name": "current_user",
+          "value": "{\"user_id\":\"034a639e-8263-4ca8-94d6-e45a1eb67ade\",\"firstname\":\"Francis\",\"lastname\":\"Comar\",\"role_id\":\"bb7a061e-495c-11ea-b77f-2e728ce88125\",\"roleInfo\":\"\",\"jwt\":{\"token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1lIjoiZnJhbmNpc2MzQGFkbWluLmNvbSIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL25hbWVpZGVudGlmaWVyIjoiMDM0YTYzOWUtODI2My00Y2E4LTk0ZDYtZTQ1YTFlYjY3YWRlIiwiaHR0cDovL3NjaGVtYXMubWljcm9zb2Z0LmNvbS93cy8yMDA4LzA2L2lkZW50aXR5L2NsYWltcy9yb2xlIjoiU3VwZXIgQWRtaW4iLCJuYmYiOjE3NTg3MDU5MDksImV4cCI6MTc1ODc0MTkwOSwiaXNzIjoiSkRlY29ycyBMTEMiLCJhdWQiOiJBbnlvbmUifQ.K-TIqqBMtski0oQ1P1fiwf36o9cFRB3nPAijwWCmk_Y\",\"refreshToken\":\"t4h42cORY5Bwy9yrSjsqrblKftPJ1nG1QQIpf8VEXe0=\"}}"
+        },
+        {
+          "name": "current_token",
+          "value": "{\"token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1lIjoiZnJhbmNpc2MzQGFkbWluLmNvbSIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL25hbWVpZGVudGlmaWVyIjoiMDM0YTYzOWUtODI2My00Y2E4LTk0ZDYtZTQ1YTFlYjY3YWRlIiwiaHR0cDovL3NjaGVtYXMubWljcm9zb2Z0LmNvbS93cy8yMDA4LzA2L2lkZW50aXR5L2NsYWltcy9yb2xlIjoiU3VwZXIgQWRtaW4iLCJuYmYiOjE3NTg3MDU5MDksImV4cCI6MTc1ODc0MTkwOSwiaXNzIjoiSkRlY29ycyBMTEMiLCJhdWQiOiJBbnlvbmUifQ.K-TIqqBMtski0oQ1P1fiwf36o9cFRB3nPAijwWCmk_Y\",\"refreshToken\":\"t4h42cORY5Bwy9yrSjsqrblKftPJ1nG1QQIpf8VEXe0=\"}"
+        }
+      ]
+    }
+  ]
+}
